@@ -39,22 +39,22 @@
       {
         "@type": "VideoGame",
         "name": "UFO: Enemy Unknown",
-        "developer": "Mythos Games",
-        "publisher": "MicroProse",
+        "author": { "@type": "Organization", "name": "Mythos Games" },
+        "publisher": { "@type": "Organization", "name": "MicroProse" },
         "datePublished": "1994"
       },
       {
         "@type": "VideoGame",
         "name": "XCOM: Enemy Unknown",
-        "developer": "Firaxis Games",
-        "publisher": "2K Games",
+        "author": { "@type": "Organization", "name": "Firaxis Games" },
+        "publisher": { "@type": "Organization", "name": "2K Games" },
         "datePublished": "2012"
       },
       {
         "@type": "VideoGame",
         "name": "XCOM 2",
-        "developer": "Firaxis Games",
-        "publisher": "2K Games",
+        "author": { "@type": "Organization", "name": "Firaxis Games" },
+        "publisher": { "@type": "Organization", "name": "2K Games" },
         "datePublished": "2016"
       }
     ]
@@ -95,6 +95,7 @@
   <p class="hero-badge">Extraterrestrial Combat Unit &mdash; Est. 1994</p>
   <h1>X-COM</h1>
   <p class="hero-tagline">Humanity's <em>last</em> line of defense<span class="blink" aria-hidden="true">_</span></p>
+  <p class="hero-pitch">Turn-based squad tactics. A secret base to run. Soldiers who stay dead.</p>
   <div class="hero-cta">
     <a href="#games" class="btn btn-primary">Explore the Games</a>
     <a href="#about" class="btn btn-ghost">Learn More</a>
@@ -117,7 +118,7 @@
         XCOM is one of gaming's most celebrated tactical strategy franchises &mdash; a series that has challenged
         players to manage a secret paramilitary organization defending Earth from alien invasion. Blending
         turn-based tactical combat with base-building, resource management, and agonizing decision-making,
-        XCOM invented a genre and has inspired countless games in its wake.
+        XCOM helped define a genre and has inspired countless games in its wake.
       </p>
       <p>
         From the lo-fi, isometric brilliance of the 1994 original to the polished cinematic tension of the modern
@@ -125,7 +126,7 @@
         overwhelmingly against you?</strong>
       </p>
       <p class="intro-kicker">
-        Permadeath. Overwatch. Panic. Chrysalids. The Geoscape. Two words that strike fear into veterans:
+        Permadeath. Overwatch. Panic. Chryssalids. The Geoscape. Two words that strike fear into veterans:
         <em>mission failed.</em>
       </p>
     </div>
@@ -135,11 +136,15 @@
   <section id="games">
     <p class="section-label fade-in">// Titles</p>
     <h2 class="fade-in fade-in-delay-1">The Games</h2>
+    <p class="section-intro fade-in fade-in-delay-1">
+      <span class="prompt">New recruit?</span> Start with XCOM: Enemy Unknown and its Enemy Within expansion.
+      <span class="prompt">Purist?</span> Go straight to 1994.
+    </p>
     <div class="era-grid">
 
       <div class="era-card original-card fade-in fade-in-delay-1">
         <div class="era-card-header original">
-          <div class="era-icon" aria-hidden="true">&#128128;</div>
+          <div class="era-icon" aria-hidden="true">[I]</div>
           <div>
             <h3>Original Series</h3>
             <small>1994 &ndash; 1997</small>
@@ -172,7 +177,7 @@
 
       <div class="era-card modern-card fade-in fade-in-delay-2">
         <div class="era-card-header modern">
-          <div class="era-icon" aria-hidden="true">&#127760;</div>
+          <div class="era-icon" aria-hidden="true">[II]</div>
           <div>
             <h3>Modern Series</h3>
             <small>2012 &ndash; Present</small>
@@ -215,7 +220,7 @@
 
       <div class="era-card spinoff-card fade-in fade-in-delay-3">
         <div class="era-card-header spinoff">
-          <div class="era-icon" aria-hidden="true">&#127918;</div>
+          <div class="era-icon" aria-hidden="true">[+]</div>
           <div>
             <h3>Spin-offs &amp; Adjacent</h3>
             <small>Other Entries</small>
@@ -224,7 +229,7 @@
         <div class="era-card-body">
           <div class="meta-row">
             <div><strong>Developer</strong><br>Various</div>
-            <div><strong>Publisher</strong><br>MicroProse / Hasbro / 2K</div>
+            <div><strong>Publisher</strong><br>MicroProse / Hasbro / Infogrames / 2K</div>
           </div>
           <ul class="game-list">
             <li>
@@ -271,12 +276,12 @@
       <div class="mechanic-card fade-in fade-in-delay-3">
         <div class="mechanic-label">Stakes</div>
         <h3>Permadeath</h3>
-        <p>Soldiers die for good. You name them, watch them rank up, and grieve them. No reload removes the cost of a bad decision.</p>
+        <p>Soldiers die for good. You name them, watch them rank up, and grieve them. Play Ironman and there is no reload to undo a bad decision.</p>
       </div>
       <div class="mechanic-card fade-in fade-in-delay-1">
         <div class="mechanic-label">Strategic Layer</div>
         <h3>The Geoscape</h3>
-        <p>Between missions, manage a global response network. Choose which countries to protect, intercept UFOs, and allocate satellites.</p>
+        <p>Between missions, manage a global response network. Intercept UFOs, choose which regions to protect, and keep your funding nations on side.</p>
       </div>
       <div class="mechanic-card fade-in fade-in-delay-2">
         <div class="mechanic-label">Strategic Layer</div>
@@ -285,9 +290,19 @@
       </div>
       <div class="mechanic-card fade-in fade-in-delay-3">
         <div class="mechanic-label">Pressure</div>
-        <h3>Global Panic</h3>
-        <p>Ignore a region and panic rises. Ignore it long enough and that country withdraws funding. XCOM can fail without a single soldier dying.</p>
+        <h3>A Losing Clock</h3>
+        <p>In the 2012 reboot, neglected countries panic, then quit the project and take their funding with them. In 1994 they could sign a pact with the aliens; in XCOM 2 the clock is the aliens' Avatar Project. You can lose without losing a firefight.</p>
       </div>
+    </div>
+    <div class="casualty-report fade-in">
+      <h3>After-Action Report: Operation Broken Lantern</h3>
+      <ul>
+        <li><span class="kia">KIA</span> Sgt. R. Okafor &mdash; 11 missions, 23 kills. Took the 95% shot. Missed.</li>
+        <li><span class="kia">KIA</span> Cpl. M. Lindqvist &mdash; 6 missions, 9 kills. Went back for Okafor.</li>
+        <li><span class="wia">WIA</span> Lt. D. Reyes &mdash; 14 missions, 31 kills. Carried nobody home.</li>
+        <li><span class="ok">OK</span> Rookie T. Barnes &mdash; 1 mission, 1 kill. Promoted to squaddie.</li>
+      </ul>
+      <p>Mission rating: success.</p>
     </div>
   </section>
 
@@ -297,7 +312,7 @@
     <h2 class="fade-in fade-in-delay-1">Key Developers</h2>
     <div class="dev-grid">
       <div class="dev-card fade-in fade-in-delay-1">
-        <div class="dev-avatar orange" aria-hidden="true">&#128100;</div>
+        <div class="dev-avatar orange" aria-hidden="true">JG</div>
         <div class="dev-info">
           <h3>Julian Gollop</h3>
           <div class="dev-role">Creator &mdash; Original Series</div>
@@ -305,7 +320,7 @@
         </div>
       </div>
       <div class="dev-card fade-in fade-in-delay-2">
-        <div class="dev-avatar orange" aria-hidden="true">&#128100;</div>
+        <div class="dev-avatar orange" aria-hidden="true">NG</div>
         <div class="dev-info">
           <h3>Nick Gollop</h3>
           <div class="dev-role">Co-Creator &mdash; Original Series</div>
@@ -313,19 +328,19 @@
         </div>
       </div>
       <div class="dev-card fade-in fade-in-delay-1">
-        <div class="dev-avatar blue" aria-hidden="true">&#128100;</div>
+        <div class="dev-avatar blue" aria-hidden="true">JS</div>
         <div class="dev-info">
           <h3>Jake Solomon</h3>
-          <div class="dev-role">Lead Designer &mdash; Modern Series</div>
-          <p>Lead designer at Firaxis Games for XCOM: Enemy Unknown (2012) and XCOM 2 (2016). Solomon championed the franchise's revival within 2K, kept the permadeath and strategic depth intact, and brought it to a new generation of players. A self-described lifelong XCOM fan.</p>
+          <div class="dev-role">Lead Designer, then Creative Director &mdash; Modern Series</div>
+          <p>Led the design of XCOM: Enemy Unknown (2012) and was creative director of XCOM 2 (2016) at Firaxis Games. Solomon championed the franchise's revival within 2K, kept the permadeath and strategic depth intact, and brought it to a new generation of players. He left Firaxis in 2023 and founded Midsummer Studios, which closed in 2026.</p>
         </div>
       </div>
       <div class="dev-card fade-in fade-in-delay-2">
-        <div class="dev-avatar blue" aria-hidden="true">&#128100;</div>
+        <div class="dev-avatar blue" aria-hidden="true">PI</div>
         <div class="dev-info">
           <h3>Pavonis Interactive</h3>
           <div class="dev-role">Long War Modders</div>
-          <p>Originally known as "Long War Studios," this team created the acclaimed Long War mods for Enemy Within and XCOM 2 &mdash; dramatically expanding both games. Their work was so respected that Firaxis commissioned them to build launch-day mods for XCOM 2, followed by Long War 2.</p>
+          <p>The team behind Long War, the acclaimed mod that dramatically expanded Enemy Unknown and Enemy Within. As Long War Studios they built launch-day mods for XCOM 2 with Firaxis, then became Pavonis Interactive and released Long War 2 in 2017.</p>
         </div>
       </div>
     </div>
@@ -351,6 +366,7 @@
         <h3>Apocalypse arrives</h3>
         <p>A bold reinvention set in a dystopian mega-city, introducing real-time combat alongside the classic turn-based mode.</p>
       </div>
+      <p class="timeline-gap fade-in">// Signal lost &mdash; 15 years without a mainline X-COM</p>
       <div class="timeline-item fade-in">
         <div class="timeline-year">2012</div>
         <h3>Firaxis reimagines XCOM</h3>
@@ -383,7 +399,7 @@
   <section id="quote">
     <blockquote class="fade-in">
       The beauty of XCOM is that every death means something. You name your soldiers. You watch them grow.
-      And when a Chrysalid takes them in the dark, you feel it.
+      And when a Chryssalid takes them in the dark, you feel it.
       <cite>&mdash; Field notes, every XCOM commander (a tribute, not a quotation)</cite>
     </blockquote>
   </section>
@@ -394,24 +410,24 @@
     <h2 class="fade-in fade-in-delay-1">Legacy &amp; Influence</h2>
     <div class="legacy-grid">
       <div class="legacy-card fade-in fade-in-delay-1">
-        <div class="legacy-icon" aria-hidden="true">&#9876;&#65039;</div>
+        <div class="legacy-icon" aria-hidden="true">[X]</div>
         <h3>Permadeath</h3>
         <p>Popularized permanent soldier death, raising emotional stakes and spawning a genre of "roguelite" tactics games.</p>
       </div>
       <div class="legacy-card fade-in fade-in-delay-2">
-        <div class="legacy-icon" aria-hidden="true">&#127970;</div>
+        <div class="legacy-icon" aria-hidden="true">[#]</div>
         <h3>Base Management</h3>
         <p>The strategic layer &mdash; managing research, engineering, and global panic &mdash; became a blueprint for countless strategy titles.</p>
       </div>
       <div class="legacy-card fade-in fade-in-delay-3">
-        <div class="legacy-icon" aria-hidden="true">&#128200;</div>
+        <div class="legacy-icon" aria-hidden="true">[&gt;]</div>
         <h3>Spiritual Successors</h3>
         <p>Inspired Xenonauts, Battletech, Phoenix Point, Midnight Suns, and an entire wave of turn-based tactics games.</p>
       </div>
       <div class="legacy-card fade-in fade-in-delay-4">
-        <div class="legacy-icon" aria-hidden="true">&#127918;</div>
+        <div class="legacy-icon" aria-hidden="true">[+]</div>
         <h3>Modding Community</h3>
-        <p>Long War mods dramatically expanded both Enemy Within and XCOM 2. Firaxis later commissioned Pavonis Interactive directly.</p>
+        <p>Long War turned Enemy Within into a far bigger campaign. Firaxis then brought its makers in for XCOM 2, and Long War 2 followed.</p>
       </div>
     </div>
   </section>
@@ -426,8 +442,8 @@
   <div class="footer-logo">X - C O M</div>
   <p>A tribute to 30+ years of alien combat &mdash; from the Geoscape to the Avenger.</p>
   <p class="footer-legal">
-    Original series &copy; Mythos Games / MicroProse &nbsp;&bull;&nbsp;
-    Modern series &copy; Firaxis Games / 2K Games &nbsp;&bull;&nbsp;
+    XCOM is a trademark of Take-Two Interactive / 2K &nbsp;&bull;&nbsp;
+    Original series by Mythos Games &amp; MicroProse, modern series by Firaxis Games &nbsp;&bull;&nbsp;
     Unofficial, non-commercial fan tribute created with respect &amp; admiration.
   </p>
 </footer>

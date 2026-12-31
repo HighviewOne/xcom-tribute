@@ -22,22 +22,36 @@
     }
   });
 
+  // Close it when focus or a click moves outside the nav, so it never covers the page
+  const navbar = document.getElementById('navbar');
+  navbar.addEventListener('focusout', e => {
+    if (e.relatedTarget && !navbar.contains(e.relatedTarget)) setNavOpen(false);
+  });
+  document.addEventListener('click', e => {
+    if (!navbar.contains(e.target)) setNavOpen(false);
+  });
+
   // ── Active nav highlight ──
-  const sections = document.querySelectorAll('section[id]');
-  const navLinkItems = navLinks.querySelectorAll('a');
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        navLinkItems.forEach(a => {
-          const isActive = a.getAttribute('href') === '#' + entry.target.id;
-          a.classList.toggle('active', isActive);
-          if (isActive) a.setAttribute('aria-current', 'location');
-          else a.removeAttribute('aria-current');
-        });
-      }
+  // The current section is the last one whose top has passed 45% of the viewport.
+  // Sections without a nav link (the quote) keep the previous link lit; the hero lights none.
+  const navTargets = [...navLinks.querySelectorAll('a')].map(link => ({
+    link, section: document.querySelector(link.getAttribute('href'))
+  }));
+  function updateActiveNav() {
+    const line = window.innerHeight * 0.45;
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    let current = navTargets.filter(t => t.section.getBoundingClientRect().top <= line).pop();
+    if (atBottom && window.scrollY > 0) current = navTargets[navTargets.length - 1];
+    navTargets.forEach(t => {
+      const isActive = t === current;
+      t.link.classList.toggle('active', isActive);
+      if (isActive) t.link.setAttribute('aria-current', 'location');
+      else t.link.removeAttribute('aria-current');
     });
-  }, { rootMargin: '-40% 0px -55% 0px' });
-  sections.forEach(s => observer.observe(s));
+  }
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+  window.addEventListener('resize', updateActiveNav);
+  updateActiveNav();
 
   // ── Scroll fade-in ──
   const fadeObserver = new IntersectionObserver(entries => {

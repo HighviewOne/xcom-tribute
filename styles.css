@@ -29,8 +29,10 @@
       --panel:    #050a0a;
       --border:   #00f0aa;
       --text:     #00f0aa;
-      --dim:      #008855;
-      --nav-h:    60px;
+      --dim:      #008855; /* borders and shadows */
+      --dim-text: #00b070; /* the same green, bright enough to read under the scanlines */
+      --red-text: #ff5c5c; /* red for small text */
+      --nav-h:    max(60px, 3.75rem);
     }
 
     html { scroll-behavior: smooth; }
@@ -103,7 +105,7 @@
       z-index: 2001;
       pointer-events: none;
       opacity: 0.02; /* resting value: without it, turning the animation off leaves a solid black page */
-      animation: flicker 0.15s infinite;
+      animation: flicker 0.15s 30; /* 4.5s power-on flicker, then steady */
     }
 
     /* ═══════════════════════════════════════════════
@@ -156,7 +158,7 @@
       display: block;
       font-size: 1.2rem;
       text-transform: uppercase;
-      color: var(--dim);
+      color: var(--dim-text);
       text-decoration: none;
       padding: 0.2rem 0.5rem;
       border: 1px solid transparent;
@@ -193,6 +195,7 @@
     header {
       position: relative;
       min-height: 100vh;
+      min-height: 100svh; /* keeps the scroll hint above mobile browser toolbars */
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -231,6 +234,13 @@
     }
     .hero-tagline em { color: var(--x-red); font-style: normal; }
 
+    .hero-pitch {
+      max-width: 44rem;
+      padding: 0.2rem 0.8rem;
+      margin: 0 0 2rem;
+      background: rgba(0,0,0,0.8);
+    }
+
     .hero-cta {
       display: flex;
       gap: 1.5rem;
@@ -246,7 +256,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      color: var(--dim);
+      color: var(--dim-text);
       font-size: 1rem;
       text-transform: uppercase;
     }
@@ -303,6 +313,7 @@
     }
 
     .section-intro { max-width: 680px; margin-bottom: 1.75rem; }
+    .prompt { color: var(--x-yellow); }
 
     .intro-box {
       border: 4px double var(--border);
@@ -320,8 +331,8 @@
       color: var(--x-yellow);
       font-size: 1rem;
     }
-    .intro-box .intro-kicker { color: var(--dim); font-size: 1.1rem; }
-    .intro-kicker em { color: var(--x-red); }
+    .intro-box .intro-kicker { color: var(--dim-text); font-size: 1.1rem; }
+    .intro-kicker em { color: var(--red-text); }
 
     /* ── CARDS ── */
     .era-grid {
@@ -345,7 +356,7 @@
       margin-bottom: 1rem;
       padding-bottom: 0.5rem;
     }
-    .era-icon { font-size: 2rem; line-height: 1; }
+    .era-icon { font-size: 2rem; line-height: 1; color: var(--x-blue); }
     .era-card-header h3 { font-size: 1.8rem; color: var(--x-yellow); }
     .era-card-header small { color: var(--x-blue); font-size: 1rem; }
 
@@ -373,7 +384,7 @@
       color: var(--x-yellow);
     }
     .game-year { color: var(--x-yellow); margin-right: 0.4rem; }
-    .game-note { display: block; font-size: 1.1rem; color: var(--dim); }
+    .game-note { display: block; font-size: 1.1rem; color: var(--dim-text); }
 
     /* ── MECHANICS ── */
     .mechanics-grid {
@@ -388,7 +399,22 @@
       background: rgba(0, 136, 85, 0.1);
     }
     .mechanic-card h3 { color: var(--x-yellow); font-size: 1.6rem; margin-bottom: 0.5rem; }
-    .mechanic-label { color: var(--x-red); font-size: 0.9rem; margin-bottom: 0.2rem; display: block; }
+    .mechanic-label { color: var(--red-text); font-size: 0.9rem; margin-bottom: 0.2rem; display: block; }
+
+    /* ── CASUALTY REPORT ── */
+    .casualty-report {
+      margin-top: 1.5rem;
+      border: 1px dashed var(--red-text);
+      padding: 1rem;
+      background: var(--panel);
+    }
+    .casualty-report h3 { color: var(--x-yellow); font-size: 1.6rem; margin-bottom: 0.5rem; }
+    .casualty-report ul { list-style: none; margin-bottom: 0.75rem; }
+    .casualty-report li { padding-left: 3rem; text-indent: -3rem; margin-bottom: 0.4rem; }
+    .casualty-report li span { display: inline-block; width: 3rem; text-indent: 0; }
+    .kia { color: var(--red-text); }
+    .wia { color: var(--x-yellow); }
+    .ok  { color: var(--x-blue); }
 
     /* ── DEVELOPERS ── */
     .dev-grid {
@@ -434,6 +460,16 @@
     .timeline-year { color: var(--x-yellow); font-size: 1.8rem; }
     .timeline-item h3 { font-size: 1.5rem; font-weight: normal; color: var(--x-teal); text-transform: uppercase; }
 
+    /* The break in the rail marks the gap between Apocalypse and the reboot */
+    .timeline-gap {
+      margin: 3rem 0 3rem calc(-1.5rem - 2px);
+      padding: 1.5rem 0 1.5rem 1.5rem;
+      border-left: 2px dashed var(--dark);
+      background: var(--dark);
+      color: var(--red-text);
+      text-transform: uppercase;
+    }
+
     /* ── QUOTE ── */
     blockquote {
       border: 4px double var(--x-red);
@@ -442,7 +478,7 @@
       font-style: italic;
       color: #fff;
     }
-    blockquote cite { color: var(--x-red); display: block; margin-top: 1rem; text-align: right; font-style: normal; }
+    blockquote cite { color: var(--red-text); display: block; margin-top: 1rem; text-align: right; font-style: normal; }
 
     /* ── LEGACY ── */
     .legacy-grid {
@@ -456,7 +492,7 @@
       background: var(--panel);
       padding: 1rem;
     }
-    .legacy-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+    .legacy-icon { font-size: 2rem; margin-bottom: 0.5rem; color: var(--x-blue); }
     .legacy-card h3 { color: var(--x-yellow); font-size: 1.5rem; margin-bottom: 0.4rem; }
 
     /* ── FOOTER ── */
@@ -467,7 +503,7 @@
       background: var(--panel);
     }
     .footer-logo { font-size: 2rem; color: var(--x-yellow); margin-bottom: 1rem; }
-    .footer-legal { margin-top: 0.4rem; font-size: 1rem; color: var(--dim); }
+    .footer-legal { margin-top: 0.4rem; font-size: 1rem; color: var(--dim-text); }
 
     /* ── ANIMATIONS ── */
     /* Only hide content when JS is running to reveal it again */
@@ -503,7 +539,7 @@
       0%, 100% { opacity: 1; }
       50% { opacity: 0; }
     }
-    .blink { animation: blink 1s step-end infinite; }
+    .blink { animation: blink 1s step-end 5; /* stops within 5s (WCAG 2.2.2) */ }
 
     /* ── MOBILE ── */
     @media (max-width: 1200px) {
@@ -523,6 +559,9 @@
         background: var(--dark);
         border-bottom: 2px solid var(--border);
         padding: 0.5rem 1rem 1rem;
+        max-height: calc(100vh - var(--nav-h));
+        max-height: calc(100dvh - var(--nav-h));
+        overflow-y: auto;
       }
       .nav-links.open { display: flex; }
       .nav-links a { padding: 0.6rem 0.5rem; }

@@ -25,7 +25,7 @@ XCOM is one of gaming's most celebrated tactical strategy franchises — challen
 
 The site is styled after a **classic 90s CRT terminal**: pixel fonts, phosphor-green glow, scanline flicker, and tactical overlays. No frameworks, no build step — just static HTML, CSS, and a sprinkle of vanilla JavaScript.
 
-> _The beauty of XCOM is that every death means something. You name your soldiers. You watch them grow. And when a Chrysalid takes them in the dark, you feel it._
+> _The beauty of XCOM is that every death means something. You name your soldiers. You watch them grow. And when a Chryssalid takes them in the dark, you feel it._
 
 ## ✨ Features
 
@@ -84,19 +84,19 @@ Contributions are welcome! Whether it's fixing a typo, correcting franchise lore
 | **Original Series** | Mythos Games / MicroProse (Julian & Nick Gollop) |
 | **Modern Series** | Firaxis Games / 2K Games (Jake Solomon) |
 | **Fonts** | [VT323](https://fonts.google.com/specimen/VT323) by Peter Hull — self-hosted under the [SIL Open Font License](fonts/OFL.txt) |
-| **Icons** | Unicode glyphs (lightweight, dependency-free) |
+| **Icons** | Plain-text glyphs such as `[+]` (no emoji, no image files) |
 
 ## ⚖️ License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
-This is an unofficial, non-commercial fan tribute. XCOM and all related trademarks are property of their respective owners (2K Games / Firaxis Games / MicroProse).
+This is an unofficial, non-commercial fan tribute. XCOM and all related trademarks are property of their respective owners (Take-Two Interactive / 2K).
 
 <div align="center">
 
 ---
 
-*Permadeath. Overwatch. Panic. Chrysalids. The Geoscape.*
+*Permadeath. Overwatch. Panic. Chryssalids. The Geoscape.*
 
 **Made with respect & admiration. 🛸**
 
