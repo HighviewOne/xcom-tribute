@@ -19,6 +19,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
+      color-scheme: dark;
       --x-teal:   #00f0aa;
       --x-green:  #00ff00;
       --x-yellow: #ffff00;
@@ -173,21 +174,19 @@
 
     .nav-toggle {
       display: none;
-      flex-direction: column;
+      align-items: center;
       justify-content: center;
-      gap: 6px;
       width: 44px;
       height: 44px;
       padding: 8px;
       background: var(--x-grey);
       border: 2px solid var(--x-yellow);
+      color: var(--x-yellow);
       cursor: pointer;
     }
-    .nav-toggle span {
-      display: block;
-      height: 3px;
-      background: var(--x-yellow);
-    }
+    /* Stroked SVG, not background-coloured bars: Samsung Internet's forced dark mode
+       dims backgrounds until the bars disappear, and ignores color-scheme. */
+    .nav-toggle svg { fill: none; stroke: currentColor; stroke-width: 3; }
 
     /* ═══════════════════════════════════════════════
        HERO
@@ -591,6 +590,8 @@
 
     @media (max-width: 600px) {
       main { padding: 1rem; margin-top: 2rem; }
+      header { padding-top: calc(var(--nav-h) + 1rem); padding-bottom: 5rem; }
+      .hero-badge { font-size: 1.1rem; padding: 0.2rem 0.5rem; }
       h2 { font-size: 2.4rem; }
       .hero-tagline { font-size: 1.6rem; }
       .dev-card { flex-direction: column; }
