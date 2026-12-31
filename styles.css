@@ -410,9 +410,24 @@
     .era-compare thead span { display: block; color: var(--x-blue); font-size: 1.1rem; }
     .era-compare tbody th { color: var(--x-blue); text-transform: uppercase; }
 
+    /* ── COUNCIL PANEL ── */
+    .council-panel { margin-top: 2.5rem; }
+    .council-panel h3 { color: var(--x-yellow); font-size: 1.8rem; margin-bottom: 0.75rem; }
+    .council-feed { border: 4px double var(--x-blue); background: var(--panel); padding: 1rem; }
+    .council-feed span { display: block; color: var(--x-blue); text-transform: uppercase; margin-bottom: 0.4rem; }
+    .council-panel dl {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: 1.25rem 1.5rem;
+      margin-top: 1.25rem;
+    }
+    .council-panel dl > div { border-left: 2px solid var(--x-blue); padding-left: 0.75rem; }
+    .council-panel dt { color: var(--x-yellow); }
+    .council-panel dt span { display: block; color: var(--x-blue); font-size: 1.1rem; }
+
     /* ── CASUALTY REPORT ── */
     .casualty-report {
-      margin-top: 1.5rem;
+      margin-top: 2.5rem;
       border: 1px dashed var(--red-text);
       padding: 1rem;
       background: var(--panel);

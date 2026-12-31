@@ -32,7 +32,7 @@ The site is styled after a **classic 90s CRT terminal**: pixel fonts, phosphor-g
 - **🖥️ Authentic CRT aesthetic** — scanlines, flicker, phosphor glow, and the `VT323` pixel font.
 - **📱 Fully responsive** — optimized for desktop and mobile, with a collapsible nav.
 - **♿ Accessible** — skip link, `aria` attributes, keyboard focus states, generous touch targets, and `prefers-reduced-motion` support (disables flicker and animations).
-- **🎯 Comprehensive content** — game history, core mechanics, a side-by-side comparison of three eras, key developers, a milestone timeline, and franchise legacy.
+- **🎯 Comprehensive content** — game history, core mechanics, a side-by-side comparison of three eras, the Council and crew, key developers, a milestone timeline, and franchise legacy.
 - **⚡ Zero dependencies** — no bundler, no npm install, no server required; the VT323 font is self-hosted, so the page makes no third-party requests.
 - **🔍 SEO-ready** — Open Graph tags, canonical URL, and JSON-LD structured data.
 
